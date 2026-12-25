@@ -1,9 +1,5 @@
 
-<p align="center">
-  <img src="./banner.svg" alt="Isaac Ayomide Okunlola — Full-Stack Software Engineer" width="100%" />
-</p>
-
----
+<h1 align="center">Hi, I'm Isaac Ayomide 👋</h1>
 
 <p>
   I'm a software engineer who enjoys figuring out how things work and building them from the ground up.
